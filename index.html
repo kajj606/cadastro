@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f6f8;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0a66c2, #4caf50);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 24px;
+        }
+
+        main {
+            max-width: 600px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            margin-top: 5px;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        .opcoes {
+            margin-top: 10px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px;
+            background: #0a66c2;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #084a91;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #0a66c2;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    Cadastro de Usuário
+</header>
+
+<main>
+    <form>
+
+        <!-- TEXT -->
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" required>
+
+        <!-- EMAIL -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+
+        <!-- PASSWORD -->
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" required>
+
+        <!-- NUMBER -->
+        <label for="idade">Idade:</label>
+        <input type="number" id="idade">
+
+        <!-- DATE -->
+        <label for="nascimento">Data de nascimento:</label>
+        <input type="date" id="nascimento">
+
+        <!-- RADIO -->
+        <label>Gênero:</label>
+        <div class="opcoes">
+            <input type="radio" name="genero" id="masc">
+            <label for="masc">Masculino</label>
+
+            <input type="radio" name="genero" id="fem">
+            <label for="fem">Feminino</label>
+        </div>
+
+        <!-- CHECKBOX -->
+        <label>Interesses:</label>
+        <div class="opcoes">
+            <input type="checkbox" id="tech">
+            <label for="tech">Tecnologia</label>
+
+            <input type="checkbox" id="esporte">
+            <label for="esporte">Esportes</label>
+        </div>
+
+        <!-- SELECT -->
+        <label for="curso">Curso:</label>
+        <select id="curso">
+            <option>Escolha...</option>
+            <option>Programação</option>
+            <option>Design</option>
+            <option>Cybersecurity</option>
+        </select>
+
+        <!-- TEXTAREA -->
+        <label for="bio">Sobre você:</label>
+        <textarea id="bio" rows="4"></textarea>
+
+        <button type="submit">Cadastrar</button>
+
+    </form>
+</main>
+
+<footer>
+    GitHub: kajj-606
+</footer>
+
+</body>
+</html>
